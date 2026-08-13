@@ -1,7 +1,10 @@
+import java.util.Arrays;
+
 public class First {
 
     public static void main(String args[]){
-        for(int i=1;i<10;i++)
+
+        System.out.println("Printing first changes");
             System.out.println("Hello Jayashri Welcome!!");
     }
 }
